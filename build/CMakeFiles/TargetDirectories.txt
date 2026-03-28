@@ -1,0 +1,3 @@
+C:/Dev/Xplane/KnobRadio/build/CMakeFiles/knobradio.dir
+C:/Dev/Xplane/KnobRadio/build/CMakeFiles/ALL_BUILD.dir
+C:/Dev/Xplane/KnobRadio/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,10 @@
+^C:\DEV\XPLANE\KNOBRADIO\BUILD\CMAKEFILES\300C64A331BC1BF3E989D80F0AF04963\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Dev/Xplane/KnobRadio -BC:/Dev/Xplane/KnobRadio/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Dev/Xplane/KnobRadio/build/knobradio.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
